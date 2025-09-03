@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(315deg, #7f5a83, #0d324d, #1c2b5f, #28313b);
+  background-size: 400% 400%;
+  animation: gradientAnimation 15s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.weather-container {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: all 0.3s ease;
+}
+
+.search-area {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search-area input {
+  width: 70%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-area input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-area input:focus {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.search-area button {
+  padding: 12px 20px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.search-area button:hover {
+  background: #e68900;
+}
+
+.weather-info {
+  margin-top: 30px;
+}
+
+.weather-info h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.weather-info .temperature {
+    font-size: 64px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.weather-details .detail {
+    text-align: center;
+}
+
+.weather-details .detail p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+.weather-details .detail span {
+    font-weight: 300;
+    font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .weather-container {
+    padding: 20px;
+  }
+
+  .weather-info .temperature {
+    font-size: 50px;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .search-area {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .search-area input {
+    width: 100%;
+  }
+
+  .search-area button {
+    width: 50%;
+  }
+}
